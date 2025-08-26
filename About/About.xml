@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Extinguisher Drone_zh</name>
+	<author>Kagami</author>
+	<packageId>Kagami.ExtinguisherDrone.zh</packageId>
+    <modVersion>1.0.0.0</modVersion>
+	<supportedVersions>
+        <li>1.6</li>
+	</supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>ludeon.rimworld.odyssey</packageId>
+            <displayName>Odyssey</displayName>
+        </li>
+    </modDependencies>
+	<description>添加了灭火无人机，可以自动寻找附近的火源并自爆释放阻燃泡沫。
+需要研究泡沫灭火器和猎手无人机。
+当探测到范围内有可触及的火焰或被点燃的小人时激活。
+不考虑活动区或小人派系，即也会扑灭动物和敌人身上的火焰。
+    </description>
+    
+	<loadAfter>
+		<li>ludeon.rimworld.odyssey</li>
+        <li>rabiosus.extinguisherdrone</li>
+	</loadAfter>
+</ModMetaData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <!-- EN: extinguisher drone -->
+    <ExtinguisherHunterDrone.label>灭火无人机</ExtinguisherHunterDrone.label>
+    <!-- EN: A security trap that deploys an extinguisher drone when fire is detected nearby. Useful for protecting sensitive areas from flames. -->
+    <ExtinguisherHunterDrone.description>探测到附近有火情时发射无人灭火器的安全装置。可用于保护敏感区域免受火焰伤害。</ExtinguisherHunterDrone.description>
+    
+    <!-- EN: A small autonomous drone designed to rush into flames and release firefoam. It sacrifices itself to extinguish fires before they can spread. -->
+    <Drone_FirefoamPopper.description>一种小型自主无人机，旨在冲入火焰并释放阻燃泡沫。它会牺牲自己以扑灭火灾，防止火势蔓延。</Drone_FirefoamPopper.description>
+
+    <!-- EN: extinguisher drone -->
+    <Drone_FirefoamPopper.label>灭火无人机</Drone_FirefoamPopper.label>
+    <!-- EN: extinguisher drone -->
+    <Drone_FirefoamPopper.labelPlural>灭火无人机</Drone_FirefoamPopper.labelPlural>
+    <!-- EN: Battery power -->
+    <Drone_FirefoamPopper.comps.CompMechPowerCell.labelOverride>电量</Drone_FirefoamPopper.comps.CompMechPowerCell.labelOverride>
+    <!-- EN: Hey, this isn't the time to be reading tooltips! There's a fire breaking out! Put it out quick!!! -->
+    <Drone_FirefoamPopper.comps.CompMechPowerCell.tooltipOverride>你怎么还有时间看这个提示！赶紧去灭火！！</Drone_FirefoamPopper.comps.CompMechPowerCell.tooltipOverride>
+
+</LanguageData>
